@@ -1,6 +1,6 @@
 {
   "name": "wexample/symfony-workspace-demo",
-  "version": "2.1.25",
+  "version": "2.1.26",
   "type": "library",
   "license": "MIT",
   "autoload": {
@@ -22,9 +22,9 @@
   ],
   "require": {
     "php": ">=8.5",
-    "wexample/symfony-design-system": ">=56.0.0",
+    "wexample/symfony-design-system": ">=57.0.0",
     "wexample/symfony-helpers": ">=19.3.0",
-    "wexample/symfony-loader": ">=33.0.0",
+    "wexample/symfony-loader": ">=34.0.0",
     "wexample/symfony-workspace": ">=2.5.0"
   },
   "require-dev": {
