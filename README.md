@@ -1,6 +1,6 @@
 # symfony-workspace-demo
 
-Version: 2.1.34
+Version: 2.1.35
 
 Demo pages of symfony-workspace
 
