@@ -38,8 +38,10 @@ final class WorkspaceController extends AbstractPagesController
 
     final public const string ROUTE_SLIDE = 'slide';
 
-    // The longest a panel may be asked to keep the visitor waiting.
-    private const int DASHBOARD_PANEL_DELAY_MAX = 5;
+    // The longest a panel may be asked to keep the visitor waiting, in
+    // seconds: enough for the spinner to show, too little for requests sent
+    // in a loop to hold the workers.
+    private const float DASHBOARD_PANEL_DELAY_MAX = 0.5;
 
     // The deck, in its order. A real editor reads its slides from a
     // repository; the demo only needs ids, its words being translations.

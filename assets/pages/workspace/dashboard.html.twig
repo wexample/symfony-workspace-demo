@@ -75,7 +75,7 @@
                         {#- Far to the right, past the screen's edge: it asks for
                             its page only once scrolled into view, and that page
                             answers late. -#}
-                        {{ dashboard.embed_tile(render_pass, 'dashboard-worker', path(panel, { service: 'worker', delay: 2.5 }), true) }}
+                        {{ dashboard.embed_tile(render_pass, 'dashboard-worker', path(panel, { service: 'worker', delay: 0.5 }), true) }}
                     </div>
                 </div>
             </div>
