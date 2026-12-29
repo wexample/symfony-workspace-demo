@@ -19,11 +19,13 @@
     } -%}
     <div class="zone zone--split">
         {{ nav.layouts(render_pass, 'composable') }}
-        {#- The board alone, its own bar at its top: no title over it. -#}
+        {#- The board alone, its own bar at its top: no title over it. What it
+            keeps is shown to everyone, so only an account changes it. -#}
         <div class="zone">
             {{ vue(render_pass, '@WexampleSymfonyWorkspaceBundle/components/workspace-board', workspace_board('demo-composable', {
                 widgets: ['demo-color', 'demo-swatch', 'demo-note'],
                 layout: default_layout,
+                editable: app.user is not null,
             })) }}
         </div>
     </div>
